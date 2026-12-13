@@ -1,0 +1,13 @@
+{
+  "name": "reelmein",
+  "version": "1.0.0",
+  "description": "Pick a movie with your friends: live trending lists, trailers and reviews, MAL-style watchlists, friend circles, rooms and group votes.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning server.js",
+    "reset": "rm -f data/reelmein.db data/reelmein.db-wal data/reelmein.db-shm"
+  }
+}

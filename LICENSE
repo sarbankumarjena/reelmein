@@ -1,0 +1,29 @@
+Copyright (c) 2026 Sarban Kumar Jena. All rights reserved.
+
+ReelMeIn, including its source code, design, text and branding, is the work of
+Sarban Kumar Jena, made at a one-day build workshop for the "Movie Time" track.
+
+Workshop organisers, mentors and judges may view, download, run and assess this
+project for the purpose of judging it.
+
+Apart from that, no part of this project may be copied, modified, published,
+redistributed or used commercially without written permission from the author.
+
+Third-party material keeps its own terms:
+
+- Plot summaries and critics' quotes come from Wikipedia under the Creative
+  Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0).
+- Film facts (release dates, cast, director, runtime, genres) come from
+  Wikidata under CC0 1.0, and cast photos from Wikimedia Commons under each
+  file's own licence.
+- Ratings, vote counts and posters come from IMDb's non-commercial datasets
+  and public pages, and are for personal, non-commercial use only.
+- Trailers are embedded from YouTube and remain the property of their owners;
+  trailer thumbnails are used as backdrops.
+- Live mode uses the TMDB API but is not endorsed or certified by TMDB.
+  Where-to-watch data is provided by JustWatch through TMDB.
+- Fonts (Bricolage Grotesque, Schibsted Grotesk, DM Mono and Anybody) are from
+  Google Fonts under the SIL Open Font License 1.1 and are loaded from Google's
+  servers, not included in this repository.
+
+The demo users, their lists, chats and votes are made up.
